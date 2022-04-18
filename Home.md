@@ -1,4 +1,4 @@
-# Welcome to Layer Contracts wiki!
+# Welcome to Layer Contracts v2!
 
 <p align="center">
 <img src="https://blog.pleets.org/img/articles/easy-http-contracts.png" width="500">
